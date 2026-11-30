@@ -19,3 +19,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-11-27,INF-004,Linux and operating systems,PID 1 and signal handling in containers,bank,lessons/2026-11-27-INF-004.md
 2026-11-28,INF-109,Docker and containers,Container vs virtual machine isolation,bank,lessons/2026-11-28-INF-109.md
 2026-11-29,INF-158,Databases and storage engines,Schema migrations and expand-contract pattern,bank,lessons/2026-11-29-INF-158.md
+2026-11-30,INF-071,Cloud architecture fundamentals,Resource deletion protection and dependencies,bank,lessons/2026-11-30-INF-071.md

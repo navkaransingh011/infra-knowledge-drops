@@ -69,7 +69,7 @@ INF-067,Cloud architecture fundamentals,Cloud storage and cost,Object vs block v
 INF-068,Cloud architecture fundamentals,Cloud storage and cost,Object versioning and lifecycle policies,High,2,"Understand recovery benefits, retention costs, and deletion behavior.",Object vs block vs file storage,Unseen,,
 INF-069,Cloud architecture fundamentals,Cloud storage and cost,Cloud egress and cross-zone charges,High,2,Identify common traffic patterns that create unexpected bills.,,Unseen,,
 INF-070,Cloud architecture fundamentals,Cloud storage and cost,Managed service maintenance and failover,High,3,"Understand provider maintenance windows, failover behavior, and client reconnection.","Regions, zones and failure domains",Unseen,,
-INF-071,Cloud architecture fundamentals,Cloud storage and cost,Resource deletion protection and dependencies,High,2,"Understand deletion guards, finalizers, and dependency-driven cleanup.",,Unseen,,
+INF-071,Cloud architecture fundamentals,Cloud storage and cost,Resource deletion protection and dependencies,High,2,"Understand deletion guards, finalizers, and dependency-driven cleanup.",,Delivered,2026-11-30,
 INF-072,Cloud architecture fundamentals,Cloud storage and cost,Cloud resource naming and immutable attributes,High,2,Recognize attributes that force replacement and plan safe changes.,,Unseen,,
 INF-073,Security and identity,Identity and authorization,Authentication vs authorization,Very high,1,Separate proving identity from determining allowed actions.,,Unseen,,
 INF-074,Security and identity,Identity and authorization,IAM policy evaluation and explicit deny,Very high,2,"Understand allow/deny evaluation, inheritance, and policy boundaries.",,Unseen,,
