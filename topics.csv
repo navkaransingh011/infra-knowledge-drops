@@ -197,7 +197,7 @@ INF-195,CI/CD and deployment engineering,Git and release operations,Feature flag
 INF-196,Observability and monitoring,Signals and metrics,Metrics vs logs vs traces,Very high,1,Choose the signal that best answers a diagnostic question.,,Unseen,,
 INF-197,Observability and monitoring,Signals and metrics,RED and USE monitoring methods,Very high,2,Apply request-focused and resource-focused monitoring systematically.,Metrics vs logs vs traces,Unseen,,
 INF-198,Observability and monitoring,Signals and metrics,"Counters, gauges and histograms",Very high,2,Understand metric types and how aggregation changes their meaning.,,Unseen,,
-INF-199,Observability and monitoring,Signals and metrics,"Percentiles: p50, p95 and p99",Very high,2,Interpret tail latency and why averages hide user pain.,"Counters, gauges and histograms",Unseen,,
+INF-199,Observability and monitoring,Signals and metrics,"Percentiles: p50, p95 and p99",Very high,2,Interpret tail latency and why averages hide user pain.,"Counters, gauges and histograms",Delivered,2026-12-01,
 INF-200,Observability and monitoring,Signals and metrics,Metric cardinality and label explosion,Very high,3,Understand how high-cardinality labels increase storage and query cost.,"Counters, gauges and histograms",Unseen,,
 INF-201,Observability and monitoring,Signals and metrics,Rate vs increase and counter resets,Very high,3,Interpret cumulative counters correctly over time windows.,"Counters, gauges and histograms",Unseen,,
 INF-202,Observability and monitoring,Alert design and evaluation,"Alert thresholds, duration and evaluation windows",Very high,2,"Understand alignment periods, retest windows, and sustained conditions.",,Unseen,,
