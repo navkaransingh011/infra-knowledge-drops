@@ -22,3 +22,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-11-30,INF-071,Cloud architecture fundamentals,Resource deletion protection and dependencies,bank,lessons/2026-11-30-INF-071.md
 2026-12-01,INF-199,Observability and monitoring,"Percentiles: p50, p95 and p99",bank,lessons/2026-12-01-INF-199.md
 2026-12-02,INF-126,Kubernetes,Requests vs limits and CPU throttling,bank,lessons/2026-12-02-INF-126.md
+2026-12-03,INF-192,CI/CD and deployment engineering,git clean and destructive deployment scripts,bank,lessons/2026-12-03-INF-192.md
