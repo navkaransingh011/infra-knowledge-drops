@@ -25,3 +25,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-03,INF-192,CI/CD and deployment engineering,git clean and destructive deployment scripts,bank,lessons/2026-12-03-INF-192.md
 2026-12-04,INF-058,Cloud architecture fundamentals,VPC peering limitations and transitive routing,bank,lessons/2026-12-04-INF-058.md
 2026-12-05,INF-096,Terraform and infrastructure as code,Resource replacement and ForceNew attributes,bank,lessons/2026-12-05-INF-096.md
+2026-12-06,INF-083,Security and identity,Secret leakage through logs and process environments,bank,lessons/2026-12-06-INF-083.md
