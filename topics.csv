@@ -144,7 +144,7 @@ INF-142,Databases and storage engines,PostgreSQL internals,MVCC and tuple visibi
 INF-143,Databases and storage engines,PostgreSQL internals,"VACUUM, autovacuum and dead tuples",Very high,3,"Understand cleanup, transaction IDs, and why tables can bloat.",MVCC and tuple visibility,Unseen,,
 INF-144,Databases and storage engines,PostgreSQL internals,"Locks, blocking and deadlocks",Very high,2,Identify lock waits and understand deadlock detection and prevention.,MVCC and tuple visibility,Unseen,,
 INF-145,Databases and storage engines,PostgreSQL internals,PostgreSQL connection limits and pooling,Very high,2,Understand backend process costs and how poolers protect the database.,,Unseen,,
-INF-146,Databases and storage engines,PostgreSQL internals,"Indexes, selectivity and query plans",Very high,2,"Understand index choice, selectivity, and basic EXPLAIN interpretation.",,Unseen,,
+INF-146,Databases and storage engines,PostgreSQL internals,"Indexes, selectivity and query plans",Very high,2,"Understand index choice, selectivity, and basic EXPLAIN interpretation.",,Delivered,2026-12-08,
 INF-147,Databases and storage engines,PostgreSQL internals,Checkpoint behavior and write pressure,Very high,3,"Understand checkpoint frequency, WAL volume, and I/O spikes.",PostgreSQL WAL and crash recovery,Unseen,,
 INF-148,Databases and storage engines,Replication and recovery,Physical vs logical replication,Very high,2,Compare page/WAL-level replication with row-change replication.,PostgreSQL WAL and crash recovery,Unseen,,
 INF-149,Databases and storage engines,Replication and recovery,Replication slots and WAL retention,Very high,3,Explain why inactive slots can retain WAL and exhaust storage.,PostgreSQL WAL and crash recovery,Unseen,,
