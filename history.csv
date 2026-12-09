@@ -28,3 +28,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-06,INF-083,Security and identity,Secret leakage through logs and process environments,bank,lessons/2026-12-06-INF-083.md
 2026-12-07,INF-219,Reliability and disaster recovery,Bulkheads and workload isolation,bank,lessons/2026-12-07-INF-219.md
 2026-12-08,INF-146,Databases and storage engines,"Indexes, selectivity and query plans",bank,lessons/2026-12-08-INF-146.md
+2026-12-09,INF-255,Docker and containers,Build context and .dockerignore,discovery,lessons/2026-12-09-INF-255.md
