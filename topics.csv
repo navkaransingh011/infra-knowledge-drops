@@ -222,7 +222,7 @@ INF-220,Reliability and disaster recovery,Resilience patterns,Graceful degradati
 INF-221,Reliability and disaster recovery,Resilience patterns,Redundancy vs resilience,High,2,Understand why duplicated components do not automatically eliminate shared failure modes.,"Regions, zones and failure domains",Unseen,,
 INF-222,Reliability and disaster recovery,Resilience patterns,Chaos engineering and failure injection,High,3,Use controlled experiments to test assumptions about recovery.,Disaster recovery drills and evidence,Unseen,,
 INF-223,Reliability and disaster recovery,Resilience patterns,Dependency mapping and failure domains,High,2,Identify shared dependencies that can defeat apparent redundancy.,Redundancy vs resilience,Unseen,,
-INF-224,Scripting and automation,Shell and command-line engineering,Shell quoting and word splitting,High,2,"Predict how quotes, spaces, globbing, and variable expansion change commands.",,Unseen,,
+INF-224,Scripting and automation,Shell and command-line engineering,Shell quoting and word splitting,High,2,"Predict how quotes, spaces, globbing, and variable expansion change commands.",,Delivered,2026-12-11,
 INF-225,Scripting and automation,Shell and command-line engineering,"Exit codes, set -e and pipeline failures",High,2,Understand shell error propagation and why scripts may continue unexpectedly.,,Unseen,,
 INF-226,Scripting and automation,Shell and command-line engineering,Signals and traps in shell scripts,High,2,Handle termination and cleanup safely in automation.,SIGTERM vs SIGKILL,Unseen,,
 INF-227,Scripting and automation,Shell and command-line engineering,Idempotent automation scripts,High,2,Design scripts that can be rerun without duplicating or damaging resources.,,Unseen,,

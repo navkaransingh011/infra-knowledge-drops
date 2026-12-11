@@ -30,3 +30,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-08,INF-146,Databases and storage engines,"Indexes, selectivity and query plans",bank,lessons/2026-12-08-INF-146.md
 2026-12-09,INF-255,Docker and containers,Build context and .dockerignore,discovery,lessons/2026-12-09-INF-255.md
 2026-12-10,INF-054,Networking and protocols,WebSockets and long-lived connections,bank,lessons/2026-12-10-INF-054.md
+2026-12-11,INF-224,Scripting and automation,Shell quoting and word splitting,bank,lessons/2026-12-11-INF-224.md
