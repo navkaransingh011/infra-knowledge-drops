@@ -35,3 +35,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-14,INF-103,Terraform and infrastructure as code,Provider version constraints and lock files,bank,lessons/2026-12-14-INF-103.md
 2026-12-15,INF-256,Kubernetes,Graceful shutdown: preStop hooks and the endpoint-removal race,discovery,lessons/2026-12-15-INF-256.md
 2026-12-16,INF-257,Databases and storage engines,HOT updates and fillfactor,discovery,lessons/2026-12-16-INF-257.md
+2026-12-17,INF-174,Distributed systems and messaging,"Consistency models: strong, eventual and read-your-writes",bank,lessons/2026-12-17-INF-174.md
