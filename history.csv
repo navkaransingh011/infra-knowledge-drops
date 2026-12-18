@@ -36,3 +36,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-15,INF-256,Kubernetes,Graceful shutdown: preStop hooks and the endpoint-removal race,discovery,lessons/2026-12-15-INF-256.md
 2026-12-16,INF-257,Databases and storage engines,HOT updates and fillfactor,discovery,lessons/2026-12-16-INF-257.md
 2026-12-17,INF-174,Distributed systems and messaging,"Consistency models: strong, eventual and read-your-writes",bank,lessons/2026-12-17-INF-174.md
+2026-12-18,INF-100,Terraform and infrastructure as code,Implicit dependencies vs depends_on,bank,lessons/2026-12-18-INF-100.md
