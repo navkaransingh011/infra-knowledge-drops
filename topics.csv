@@ -140,7 +140,7 @@ INF-138,Kubernetes,"Configuration, security and operations",PodDisruptionBudget 
 INF-139,Kubernetes,"Configuration, security and operations",Rolling update failure and rollback,High,3,"Diagnose stalled rollouts, maxUnavailable, readiness, and incompatible versions.","Deployment, ReplicaSet and reconciliation loop",Unseen,,
 INF-140,Kubernetes,"Configuration, security and operations","Node pressure, eviction and kubelet behavior",High,3,"Understand disk, memory, and PID pressure signals and pod eviction.",Memory limits and OOMKilled,Unseen,,
 INF-141,Databases and storage engines,PostgreSQL internals,PostgreSQL WAL and crash recovery,Very high,2,Understand write-ahead logging and how WAL supports durability and recovery.,,Unseen,,
-INF-142,Databases and storage engines,PostgreSQL internals,MVCC and tuple visibility,Very high,3,Explain how concurrent transactions see consistent row versions.,,Unseen,,
+INF-142,Databases and storage engines,PostgreSQL internals,MVCC and tuple visibility,Very high,3,Explain how concurrent transactions see consistent row versions.,,Delivered,2026-12-19,
 INF-143,Databases and storage engines,PostgreSQL internals,"VACUUM, autovacuum and dead tuples",Very high,3,"Understand cleanup, transaction IDs, and why tables can bloat.",MVCC and tuple visibility,Unseen,,
 INF-144,Databases and storage engines,PostgreSQL internals,"Locks, blocking and deadlocks",Very high,2,Identify lock waits and understand deadlock detection and prevention.,MVCC and tuple visibility,Unseen,,
 INF-145,Databases and storage engines,PostgreSQL internals,PostgreSQL connection limits and pooling,Very high,2,Understand backend process costs and how poolers protect the database.,,Unseen,,
