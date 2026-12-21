@@ -39,3 +39,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-18,INF-100,Terraform and infrastructure as code,Implicit dependencies vs depends_on,bank,lessons/2026-12-18-INF-100.md
 2026-12-19,INF-142,Databases and storage engines,MVCC and tuple visibility,bank,lessons/2026-12-19-INF-142.md
 2026-12-20,INF-036,Networking and protocols,Recursive vs authoritative DNS,bank,lessons/2026-12-20-INF-036.md
+2026-12-21,INF-258,Cloud economics,S3 lifecycle transitions: small objects and minimum durations,discovery,lessons/2026-12-21-INF-258.md
