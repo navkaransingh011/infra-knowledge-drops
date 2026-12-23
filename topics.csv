@@ -18,7 +18,7 @@ INF-016,Linux and operating systems,Filesystems and resource limits,File descrip
 INF-017,Linux and operating systems,Filesystems and resource limits,ulimit vs systemd resource limits,Very high,3,Determine which process limits apply to a service launched by systemd.,File descriptors and per-process limits,Unseen,,
 INF-018,Linux and operating systems,Filesystems and resource limits,Mount namespaces and filesystem mounts,Very high,3,Understand how mount visibility differs between host and isolated processes.,Linux namespaces,Unseen,,
 INF-019,Linux and operating systems,Permissions and diagnostics,umask and default file permissions,High,2,Predict permissions created by a process and avoid overly permissive files.,Linux permissions,Unseen,,
-INF-020,Linux and operating systems,Permissions and diagnostics,Linux capabilities vs root,High,3,Understand how capabilities split privileged operations and reduce container privilege.,Linux permissions,Unseen,,
+INF-020,Linux and operating systems,Permissions and diagnostics,Linux capabilities vs root,High,3,Understand how capabilities split privileged operations and reduce container privilege.,Linux permissions,Delivered,2026-12-23,
 INF-021,Linux and operating systems,Permissions and diagnostics,strace for system-call debugging,High,3,"Use system-call traces to distinguish permission, network, and filesystem failures.",,Unseen,,
 INF-022,Linux and operating systems,Permissions and diagnostics,procfs and sysfs for runtime inspection,High,2,Know what /proc and /sys expose and how operators use them.,,Unseen,,
 INF-023,Networking and protocols,IP addressing and routing,CIDR and subnet calculations,Very high,1,"Calculate network, usable range, and overlap risks for IPv4 CIDRs.",,Unseen,,

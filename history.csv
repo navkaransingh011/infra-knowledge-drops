@@ -41,3 +41,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-20,INF-036,Networking and protocols,Recursive vs authoritative DNS,bank,lessons/2026-12-20-INF-036.md
 2026-12-21,INF-258,Cloud economics,S3 lifecycle transitions: small objects and minimum durations,discovery,lessons/2026-12-21-INF-258.md
 2026-12-22,INF-241,Storage and object systems,Data transfer acceleration and edge caching,bank,lessons/2026-12-22-INF-241.md
+2026-12-23,INF-020,Linux and operating systems,Linux capabilities vs root,bank,lessons/2026-12-23-INF-020.md
