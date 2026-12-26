@@ -44,3 +44,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-23,INF-020,Linux and operating systems,Linux capabilities vs root,bank,lessons/2026-12-23-INF-020.md
 2026-12-24,INF-073,Security and identity,Authentication vs authorization,bank,lessons/2026-12-24-INF-073.md
 2026-12-25,INF-215,Reliability and disaster recovery,Split brain during database failover,bank,lessons/2026-12-25-INF-215.md
+2026-12-26,INF-026,Networking and protocols,ARP and MAC address resolution,bank,lessons/2026-12-26-INF-026.md

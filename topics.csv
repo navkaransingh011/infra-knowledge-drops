@@ -24,7 +24,7 @@ INF-022,Linux and operating systems,Permissions and diagnostics,procfs and sysfs
 INF-023,Networking and protocols,IP addressing and routing,CIDR and subnet calculations,Very high,1,"Calculate network, usable range, and overlap risks for IPv4 CIDRs.",,Unseen,,
 INF-024,Networking and protocols,IP addressing and routing,Longest-prefix-match routing,Very high,2,Predict which route wins when multiple routes match a destination.,CIDR and subnet calculations,Unseen,,
 INF-025,Networking and protocols,IP addressing and routing,Default routes and asymmetric routing,Very high,2,Explain default gateways and how asymmetric paths can break stateful traffic.,Longest-prefix-match routing,Unseen,,
-INF-026,Networking and protocols,IP addressing and routing,ARP and MAC address resolution,Very high,2,Trace how a host finds the link-layer address for a local destination.,,Unseen,,
+INF-026,Networking and protocols,IP addressing and routing,ARP and MAC address resolution,Very high,2,Trace how a host finds the link-layer address for a local destination.,,Delivered,2026-12-26,
 INF-027,Networking and protocols,IP addressing and routing,"IPv4 fragmentation, MTU and MSS",Very high,3,Explain packet-size limits and why path MTU problems cause mysterious hangs.,TCP handshake and packet flow,Unseen,,
 INF-028,Networking and protocols,IP addressing and routing,ICMP and the limits of ping,Very high,1,Understand what ping tests and why success or failure does not prove application reachability.,,Unseen,,
 INF-029,Networking and protocols,TCP and UDP,TCP three-way handshake,Very high,1,"Trace SYN, SYN-ACK, ACK and identify where connection establishment can fail.",,Unseen,,
