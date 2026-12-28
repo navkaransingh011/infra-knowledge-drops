@@ -46,3 +46,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-25,INF-215,Reliability and disaster recovery,Split brain during database failover,bank,lessons/2026-12-25-INF-215.md
 2026-12-26,INF-026,Networking and protocols,ARP and MAC address resolution,bank,lessons/2026-12-26-INF-026.md
 2026-12-27,INF-259,Observability and monitoring,Prometheus staleness markers and the 5-minute lookback,discovery,lessons/2026-12-27-INF-259.md
+2026-12-28,INF-225,Scripting and automation,"Exit codes, set -e and pipeline failures",bank,lessons/2026-12-28-INF-225.md
