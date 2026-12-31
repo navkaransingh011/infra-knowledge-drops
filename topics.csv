@@ -225,7 +225,7 @@ INF-223,Reliability and disaster recovery,Resilience patterns,Dependency mapping
 INF-224,Scripting and automation,Shell and command-line engineering,Shell quoting and word splitting,High,2,"Predict how quotes, spaces, globbing, and variable expansion change commands.",,Delivered,2026-12-11,
 INF-225,Scripting and automation,Shell and command-line engineering,"Exit codes, set -e and pipeline failures",High,2,Understand shell error propagation and why scripts may continue unexpectedly.,,Delivered,2026-12-28,
 INF-226,Scripting and automation,Shell and command-line engineering,Signals and traps in shell scripts,High,2,Handle termination and cleanup safely in automation.,SIGTERM vs SIGKILL,Unseen,,
-INF-227,Scripting and automation,Shell and command-line engineering,Idempotent automation scripts,High,2,Design scripts that can be rerun without duplicating or damaging resources.,,Unseen,,
+INF-227,Scripting and automation,Shell and command-line engineering,Idempotent automation scripts,High,2,Design scripts that can be rerun without duplicating or damaging resources.,,Delivered,2026-12-31,
 INF-228,Scripting and automation,Shell and command-line engineering,"curl, jq and robust API scripting",High,2,"Build reliable API checks with timeouts, status validation, and JSON parsing.",HTTP request lifecycle and status codes,Unseen,,
 INF-229,Scripting and automation,Automation reliability,Timeouts and bounded execution,High,1,Prevent scripts and jobs from hanging indefinitely.,,Unseen,,
 INF-230,Scripting and automation,Automation reliability,Lock files and concurrent job prevention,High,2,Prevent two scheduled jobs from modifying the same resources simultaneously.,,Unseen,,
