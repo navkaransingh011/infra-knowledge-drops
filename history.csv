@@ -50,3 +50,4 @@ date,id,domain,microtopic,mode,lesson_file
 2026-12-29,INF-106,Terraform and infrastructure as code,Plan review and destructive-change detection,bank,lessons/2026-12-29-INF-106.md
 2026-12-30,INF-113,Docker and containers,Container health checks vs process state,bank,lessons/2026-12-30-INF-113.md
 2026-12-31,INF-227,Scripting and automation,Idempotent automation scripts,bank,lessons/2026-12-31-INF-227.md
+2027-01-01,INF-101,Terraform and infrastructure as code,for_each vs count and stable addressing,bank,lessons/2027-01-01-INF-101.md
